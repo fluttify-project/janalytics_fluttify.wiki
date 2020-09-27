@@ -1,4 +1,4 @@
-欢迎使用极光统计Flutter插件！
+欢迎使用极光统计Flutter插件！如有未完善的内容，请参考[极光官方参考文档](https://docs.jiguang.cn/janalytics/guideline/intro/).
 
 ### 插件除了由Fluttify生成的原生接口绑定外，主要分为3个文件
 - `janalytics.dart`: 极光统计核心类，所有的功能接口都在此文件中；
