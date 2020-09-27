@@ -1,0 +1,12 @@
+## 极光统计
+- [Home](https://github.com/fluttify-project/janalytics_fluttify/wiki)
+## 接口使用
+- [初始化](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
+- [自定义事件统计](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BA%8B%E4%BB%B6%E7%BB%9F%E8%AE%A1)
+- [账户纬度模型](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E8%B4%A6%E6%88%B7%E7%BB%B4%E5%BA%A6%E6%A8%A1%E5%9E%8B)
+- [页面流统计](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E9%A1%B5%E9%9D%A2%E6%B5%81%E7%BB%9F%E8%AE%A1)
+- [错误码](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E9%94%99%E8%AF%AF%E7%A0%81)
+## 常见问题
+- [Android](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [iOS](https://github.com/fluttify-project/janalytics_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+## 关于Fluttify
