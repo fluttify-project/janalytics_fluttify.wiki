@@ -1,6 +1,6 @@
 欢迎使用极光统计Flutter插件！
 
 ### 插件除了由Fluttify生成的原生接口绑定外，主要分为3个文件
-- `janalytics.dart`: `AmapView`是主要的负责显示地图的widget。
-- `models.dart`: `AmapController`会在地图创建完成的回调中传给dart端，此时可以通过调用`AmapController`来控制地图。
-- `models.dart`: 存放所有与地图无直接联系的功能，比如说转换坐标。
+- `janalytics.dart`: 极光统计核心类，所有的功能接口都在此文件中；
+- `models.dart`: 存放所有的模型类；
+- `page_analyzer.dart`: 页面自动分析类，传入`MaterialApp`的`navigatorObservers`参数中，可以自动对页面进行统计；
